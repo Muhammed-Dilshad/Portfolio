@@ -1,0 +1,1472 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Muhammed Dilshad K — Electrical &amp; Electronics Engineer</title>
+    <meta
+      name="claude:search"
+      content="Portfolio website of an electrical and electronics engineer. Visitors browse experience, filterable engineering projects in EV, embedded, IoT and power electronics, skills, achievements and certifications. Full-width dark or light bento-style layout; similar to a developer or engineer portfolio."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap"
+    />
+    <style>
+      :root {
+        --bg: #f4f3ee;
+        --panel: #fff;
+        --ink: #14201a;
+        --mut: #5a665d;
+        --line: #d9dcd2;
+        --acc: #1f5c46;
+        --res: #2b5d8a;
+        --dev: #9a6410;
+        --glow: rgba(31, 92, 70, 0.08);
+        --pad: clamp(18px, 3.4vw, 64px);
+        --r: 14px;
+        color-scheme: light;
+      }
+
+      @media (prefers-color-scheme: light) {
+        :root:not([data-theme="light"]) {
+          --bg: #0c1310;
+          --panel: #141d18;
+          --ink: #e8efe9;
+          --mut: #93a39a;
+          --line: #25332b;
+          --acc: #5fd1a0;
+          --res: #6aa8e0;
+          --dev: #e0ac4a;
+          --glow: rgba(95, 209, 160, 0.1);
+          color-scheme: dark;
+        }
+      }
+
+      :root[data-theme="dark"] {
+        --bg: #0c1310;
+        --panel: #141d18;
+        --ink: #e8efe9;
+        --mut: #93a39a;
+        --line: #25332b;
+        --acc: #5fd1a0;
+        --res: #6aa8e0;
+        --dev: #e0ac4a;
+        --glow: rgba(95, 209, 160, 0.1);
+        color-scheme: dark;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+        scroll-padding-top: 76px;
+      }
+
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font:
+          16px/1.65 "IBM Plex Sans",
+          system-ui,
+          sans-serif;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      :root {
+        box-sizing: border-box;
+        padding-top: env(safe-area-inset-top, 0px);
+        padding-bottom: env(safe-area-inset-bottom, 0px);
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      h1,
+      h2 {
+        font-family: Newsreader, Georgia, serif;
+        font-weight: 500;
+        letter-spacing: -0.02em;
+        line-height: 1.08;
+        margin: 0;
+      }
+
+      h1 {
+        font-size: clamp(2.3rem, 4.6vw, 5rem);
+        max-width: 19ch;
+      }
+
+      h2 {
+        font-size: clamp(1.5rem, 2vw, 2.1rem);
+      }
+
+      h3 {
+        margin: 0;
+        font-size: 1.05rem;
+        font-weight: 600;
+      }
+
+      .mono {
+        font-family: "IBM Plex Mono", monospace;
+      }
+
+      .eyebrow {
+        font-size: 0.74rem;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        color: var(--acc);
+        margin: 0 0 14px;
+      }
+
+      .lead {
+        color: var(--mut);
+        font-size: 1.1rem;
+        max-width: 60ch;
+      }
+
+      .bar {
+        position: sticky;
+        top: 0;
+        z-index: 30;
+        display: flex;
+        align-items: center;
+        gap: 24px;
+        padding: 12px var(--pad);
+        background: color-mix(in srgb, var(--bg) 88%, transparent);
+        backdrop-filter: blur(12px);
+        border-bottom: 1px solid var(--line);
+      }
+
+      .brand {
+        font:
+          500 1.25rem Newsreader,
+          serif;
+        margin-right: auto;
+      }
+
+      .bar nav {
+        display: flex;
+        gap: 22px;
+        font-size: 0.9rem;
+        color: var(--mut);
+      }
+
+      .bar nav a:hover {
+        color: var(--ink);
+      }
+
+      .ib {
+        font: inherit;
+        font-size: 0.82rem;
+        color: var(--ink);
+        background: none;
+        border: 1px solid var(--line);
+        border-radius: 99px;
+        padding: 6px 14px;
+        cursor: pointer;
+      }
+
+      .ib:hover {
+        border-color: var(--acc);
+      }
+
+      .menu {
+        display: none;
+      }
+
+      .btn {
+        display: inline-block;
+        padding: 11px 20px;
+        border: 1px solid var(--line);
+        border-radius: 99px;
+        font-weight: 500;
+        font-size: 0.92rem;
+        transition: 0.2s;
+      }
+
+      .btn:hover {
+        border-color: var(--acc);
+      }
+
+      .btn.solid {
+        background: var(--acc);
+        border-color: var(--acc);
+        color: var(--bg);
+      }
+
+      .btn svg {
+        vertical-align: -3px;
+        margin-right: 8px;
+      }
+
+      .row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+      }
+
+      .hero {
+        display: grid;
+        grid-template-columns: repeat(12, 1fr);
+        gap: 16px;
+        padding: 32px var(--pad) 0;
+      }
+
+      .tile {
+        background: var(--panel);
+        border: 1px solid var(--line);
+        border-radius: var(--r);
+        padding: clamp(24px, 3vw, 48px);
+      }
+
+      .hero-main {
+        grid-column: span 8;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        min-height: 62vh;
+        background:
+          radial-gradient(circle at 85% 0, var(--glow), transparent 55%),
+          var(--panel);
+      }
+
+      .hero-main .lead {
+        margin: 22px 0 28px;
+      }
+
+      .spec {
+        grid-column: span 4;
+        margin: 0;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+      }
+
+      .spec div {
+        display: flex;
+        justify-content: space-between;
+        gap: 16px;
+        padding: 14px 0;
+        border-bottom: 1px solid var(--line);
+        font-size: 0.92rem;
+      }
+
+      .spec div:last-child {
+        border: 0;
+      }
+
+      .spec dt {
+        font:
+          0.72rem "IBM Plex Mono",
+          monospace;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        color: var(--mut);
+        padding-top: 3px;
+      }
+
+      .spec dd {
+        margin: 0;
+        text-align: right;
+        font-weight: 500;
+      }
+
+      #kpis {
+        grid-column: span 12;
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 16px;
+      }
+
+      .kpi {
+        background: var(--panel);
+        border: 1px solid var(--line);
+        border-radius: var(--r);
+        padding: 26px 28px;
+      }
+
+      .kpi b {
+        display: block;
+        font:
+          500 clamp(2.2rem, 3.2vw, 3.6rem)/1 Newsreader,
+          serif;
+        color: var(--acc);
+      }
+
+      .kpi span {
+        display: block;
+        margin-top: 10px;
+        font-size: 0.84rem;
+        color: var(--mut);
+      }
+
+      .sec {
+        display: grid;
+        grid-template-columns: 230px minmax(0, 1fr);
+        gap: clamp(24px, 4vw, 64px);
+        padding: clamp(56px, 7vw, 104px) var(--pad) 0;
+      }
+
+      .head {
+        position: sticky;
+        top: 90px;
+        align-self: start;
+      }
+
+      .head h2 {
+        max-width: 14ch;
+      }
+
+      .body {
+        min-width: 0;
+      }
+
+      .cols {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr));
+        gap: clamp(24px, 3vw, 48px);
+      }
+
+      .prose p {
+        margin: 0 0 14px;
+        color: var(--mut);
+        font-size: 1.05rem;
+        max-width: 62ch;
+      }
+
+      .facts {
+        display: grid;
+        gap: 14px;
+        margin-top: 24px;
+      }
+
+      .facts div {
+        background: var(--panel);
+        border: 1px solid var(--line);
+        border-radius: var(--r);
+        padding: 18px 22px;
+      }
+
+      .facts p {
+        margin: 0;
+      }
+
+      .k {
+        font:
+          0.72rem "IBM Plex Mono",
+          monospace;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        color: var(--mut);
+      }
+
+      .timeline {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(min(100%, 460px), 1fr));
+        gap: 16px;
+      }
+
+      .exp {
+        background: var(--panel);
+        border: 1px solid var(--line);
+        border-radius: var(--r);
+        padding: 26px;
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+      }
+
+      .when {
+        font:
+          0.78rem "IBM Plex Mono",
+          monospace;
+        color: var(--acc);
+      }
+
+      .co {
+        color: var(--mut);
+        font-weight: 500;
+        margin: 0 0 6px;
+      }
+
+      .exp p {
+        margin: 0;
+        color: var(--mut);
+        font-size: 0.95rem;
+      }
+
+      .exp ul {
+        margin: 10px 0 0;
+        padding-left: 18px;
+        color: var(--mut);
+        font-size: 0.92rem;
+      }
+
+      .exp li {
+        margin-bottom: 4px;
+      }
+
+      .exp .tags {
+        margin-top: 14px;
+      }
+
+      .filters {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-bottom: 20px;
+      }
+
+      .chip {
+        font:
+          0.78rem "IBM Plex Mono",
+          monospace;
+        padding: 7px 14px;
+        border: 1px solid var(--line);
+        background: none;
+        border-radius: 99px;
+        cursor: pointer;
+        color: var(--mut);
+      }
+
+      .chip.on,
+      .chip:hover {
+        border-color: var(--acc);
+        color: var(--acc);
+      }
+
+      .cards {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr));
+        gap: 16px;
+      }
+
+      .card {
+        background: var(--panel);
+        border: 1px solid var(--line);
+        border-radius: var(--r);
+        padding: 26px;
+        display: flex;
+        flex-direction: column;
+        gap: 13px;
+        transition: 0.25s;
+      }
+
+      .card:hover {
+        border-color: var(--acc);
+        transform: translateY(-3px);
+        box-shadow: 0 18px 40px -24px var(--acc);
+      }
+
+      .top {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 10px;
+      }
+
+      .cat {
+        font:
+          0.72rem "IBM Plex Mono",
+          monospace;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        color: var(--mut);
+      }
+
+      .badge {
+        font:
+          0.7rem "IBM Plex Mono",
+          monospace;
+        padding: 3px 10px;
+        border-radius: 99px;
+        white-space: nowrap;
+        background: color-mix(in srgb, currentColor 14%, transparent);
+      }
+
+      .b-done {
+        color: var(--acc);
+      }
+
+      .b-res {
+        color: var(--res);
+      }
+
+      .b-dev {
+        color: var(--dev);
+      }
+
+      .card p {
+        margin: 0;
+        color: var(--mut);
+        font-size: 0.94rem;
+      }
+
+      .role {
+        color: var(--ink) !important;
+        font-weight: 500;
+        font-size: 0.85rem !important;
+      }
+
+      .card ul {
+        margin: 0;
+        padding-left: 18px;
+        color: var(--mut);
+        font-size: 0.9rem;
+      }
+
+      .card li {
+        margin-bottom: 4px;
+      }
+
+      .out {
+        border-left: 3px solid var(--acc);
+        padding: 3px 0 3px 12px;
+        font-weight: 500;
+        font-size: 0.9rem !important;
+        color: var(--ink) !important;
+      }
+
+      .tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px;
+        margin-top: auto;
+      }
+
+      .tags span {
+        font:
+          0.72rem "IBM Plex Mono",
+          monospace;
+        border: 1px solid var(--line);
+        border-radius: 6px;
+        padding: 2px 8px;
+        color: var(--mut);
+      }
+
+      .more {
+        font-weight: 500;
+        color: var(--acc);
+        font-size: 0.9rem;
+      }
+
+      .sub {
+        margin: 44px 0 14px;
+        font-size: 1.05rem;
+      }
+
+      .sub.first {
+        margin-top: 0;
+      }
+
+      .rows {
+        border-top: 1px solid var(--line);
+      }
+
+      .r {
+        display: flex;
+        justify-content: space-between;
+        gap: 18px;
+        padding: 14px 0;
+        border-bottom: 1px solid var(--line);
+        font-size: 0.93rem;
+      }
+
+      .r small {
+        display: block;
+        color: var(--mut);
+        font-size: 0.82rem;
+      }
+
+      .r em {
+        font:
+          0.78rem "IBM Plex Mono",
+          monospace;
+        color: var(--acc);
+        font-style: normal;
+        white-space: nowrap;
+      }
+
+      a.r:hover b {
+        color: var(--acc);
+      }
+
+      .lab {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+        gap: 12px;
+      }
+
+      .lab div,
+      .lab a {
+        background: var(--panel);
+        border: 1px solid var(--line);
+        border-radius: var(--r);
+        padding: 18px;
+      }
+
+      .lab b {
+        display: block;
+        font-size: 0.95rem;
+      }
+
+      .lab p {
+        margin: 6px 0 0;
+        color: var(--mut);
+        font-size: 0.85rem;
+      }
+
+      .lab .mono {
+        display: block;
+        font-size: 0.7rem;
+        color: var(--acc);
+        margin-top: 10px;
+      }
+
+      .caps {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        gap: 16px;
+      }
+
+      .cap {
+        background: var(--panel);
+        border: 1px solid var(--line);
+        border-radius: var(--r);
+        padding: 24px;
+      }
+
+      .cap h3 {
+        margin-bottom: 10px;
+        font-size: 0.95rem;
+        color: var(--acc);
+      }
+
+      .cap p {
+        margin: 0;
+        color: var(--mut);
+        font-size: 0.9rem;
+      }
+
+      .contact {
+        padding: clamp(32px, 5vw, 72px);
+        background:
+          radial-gradient(circle at 10% 100%, var(--glow), transparent 60%),
+          var(--panel);
+      }
+
+      .contact h2 {
+        max-width: 20ch;
+        margin-bottom: 16px;
+        font-size: clamp(1.8rem, 3vw, 3rem);
+      }
+
+      .contact .lead {
+        margin: 0 0 24px;
+      }
+
+      footer {
+        padding: 40px var(--pad) 48px;
+        font-size: 0.82rem;
+        color: var(--mut);
+      }
+
+      .reveal {
+        opacity: 0;
+        transform: translateY(14px);
+        transition:
+          opacity 0.6s,
+          transform 0.6s;
+      }
+
+      .reveal.in {
+        opacity: 1;
+        transform: none;
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .reveal {
+          opacity: 1;
+          transform: none;
+          transition: none;
+        }
+
+        html {
+          scroll-behavior: auto;
+        }
+
+        .card:hover {
+          transform: none;
+        }
+      }
+
+      @media (max-width: 1000px) {
+        .hero-main,
+        .spec {
+          grid-column: span 12;
+        }
+
+        .hero-main {
+          min-height: 0;
+        }
+
+        #kpis {
+          grid-template-columns: 1fr 1fr;
+        }
+
+        .sec {
+          grid-template-columns: 1fr;
+          gap: 20px;
+        }
+
+        .head {
+          position: static;
+        }
+
+        .head h2 {
+          max-width: none;
+        }
+      }
+
+      @media (max-width: 760px) {
+        .menu {
+          display: block;
+        }
+
+        .bar nav {
+          display: none;
+          position: absolute;
+          top: 100%;
+          left: 0;
+          right: 0;
+          flex-direction: column;
+          gap: 14px;
+          padding: 18px var(--pad);
+          background: var(--bg);
+          border-bottom: 1px solid var(--line);
+        }
+
+        .bar nav.show {
+          display: flex;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <header class="bar" id="top">
+      <a href="#top" class="brand">Muhammed Dilshad K</a>
+      <nav id="links">
+        <a href="#profile">Profile</a><a href="#experience">Experience</a
+        ><a href="#projects">Projects</a><a href="#capabilities">Skills</a
+        ><a href="#credentials">Credentials</a><a href="#contact">Contact</a>
+      </nav>
+      <button class="ib" id="theme" aria-label="Toggle theme">Theme</button>
+      <button class="ib menu" id="menu" aria-label="Toggle menu">Menu</button>
+    </header>
+    <main>
+      <section class="hero">
+        <div class="tile hero-main">
+          <p class="mono eyebrow">
+            Electrical &amp; Electronics Engineer · B.Tech 2026
+          </p>
+          <h1>
+            Engineering electric vehicle, embedded and IoT systems that work in
+            the field.
+          </h1>
+          <p class="lead">
+            High-voltage lead on a nationally ranked E-Baja vehicle, telemetry
+            lead on a nationally ranked electric go-kart, and power electronics
+            researcher. Now in the Reliability Lab at V-Guard.
+          </p>
+          <div class="row">
+            <a href="#projects" class="btn solid">View selected work</a
+            ><a href="#experience" class="btn">Experience</a>
+          </div>
+        </div>
+        <dl class="tile spec" id="spec"></dl>
+        <div id="kpis"></div>
+      </section>
+      <section id="profile" class="sec">
+        <div class="head">
+          <p class="mono eyebrow">01 · Profile</p>
+          <h2>Practical engineering, from schematic to dashboard.</h2>
+        </div>
+        <div class="body">
+          <div class="cols">
+            <div class="prose">
+              <p>
+                I am an Electrical and Electronics Engineering graduate of
+                Muthoot Institute of Technology &amp; Science (2026), working
+                across EV powertrain safety, embedded firmware, wireless
+                telemetry and power converter research.
+              </p>
+              <p>
+                My approach is evidence-first: simulate, instrument, test, then
+                document. Every project is labelled with its real status.
+              </p>
+            </div>
+            <div class="facts" id="facts"></div>
+          </div>
+        </div>
+      </section>
+      <section id="experience" class="sec">
+        <div class="head">
+          <p class="mono eyebrow">02 · Experience</p>
+          <h2>Leadership and industry exposure.</h2>
+        </div>
+        <div class="body">
+          <div class="timeline" id="exp"></div>
+        </div>
+      </section>
+      <section id="projects" class="sec">
+        <div class="head">
+          <p class="mono eyebrow">03 · Selected work</p>
+          <h2>Built, validated and in development.</h2>
+        </div>
+        <div class="body">
+          <div class="filters" id="filters"></div>
+          <div class="cards" id="cards"></div>
+          <div class="cols">
+            <div>
+              <h3 class="sub">Earlier work</h3>
+              <div class="rows" id="earlier"></div>
+            </div>
+            <div>
+              <h3 class="sub">Engineering lab</h3>
+              <div class="lab" id="lab"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="capabilities" class="sec">
+        <div class="head">
+          <p class="mono eyebrow">04 · Capabilities</p>
+          <h2>Skills by purpose.</h2>
+        </div>
+        <div class="body">
+          <div class="caps" id="caps"></div>
+        </div>
+      </section>
+      <section id="credentials" class="sec">
+        <div class="head">
+          <p class="mono eyebrow">05 · Credentials</p>
+          <h2>Recognition and certification.</h2>
+        </div>
+        <div class="body">
+          <div class="cols">
+            <div>
+              <h3 class="sub first">Achievements</h3>
+              <div class="rows" id="awards"></div>
+            </div>
+            <div>
+              <h3 class="sub first">Certifications</h3>
+              <div class="rows" id="certs"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="contact" class="sec">
+        <div class="head">
+          <p class="mono eyebrow">06 · Contact</p>
+        </div>
+        <div class="body">
+          <div class="tile contact">
+            <h2>Open to EV, embedded, IoT and power electronics roles.</h2>
+            <p class="lead">
+              Also glad to discuss research collaboration or product engineering
+              work.
+            </p>
+            <div class="row">
+              <a
+                class="btn solid"
+                id="email-btn"
+                href="#contact"
+                aria-label="Send me an email"
+                ><svg
+                  viewBox="0 0 24 24"
+                  width="18"
+                  height="18"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+                  <path d="m3 7 9 6 9-6"></path></svg
+                >Email me</a
+              >
+              <a
+                class="btn"
+                href="https://linkedin.com/in/muhammeddilshadk"
+                target="_blank"
+                rel="noopener noreferrer"
+                >LinkedIn</a
+              ><a
+                class="btn"
+                href="https://github.com/Muhammed-Dilshad"
+                target="_blank"
+                rel="noopener noreferrer"
+                >GitHub</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>© 2026 Muhammed Dilshad K</footer>
+    <script>
+      // ---------- Data (edit here) ----------
+      const spec = [
+        ["Focus", "EV · Embedded · IoT"],
+        ["Education", "B.Tech EEE, MITS"],
+        ["CGPA", "7.57 (2026)"],
+        ["Leadership", "HV Lead · IoT Lead"],
+        ["Research", "High-gain DC–DC"],
+        ["Current", "Quality, V-Guard"],
+      ];
+      const kpis = [
+        ["AIR 7", "GKDC 2025, electric go-kart"],
+        ["AIR 32", "BAJA SAEINDIA 2026, E-Baja"],
+        ["Kerala #1", "GKDC & BAJA rankings"],
+        ["1 + 1", "Conference papers: published + accepted"],
+      ];
+      const facts = [
+        [
+          "Education",
+          "B.Tech, Electrical & Electronics Engineering, Muthoot Institute of Technology & Science, 2026",
+        ],
+        [
+          "Core interests",
+          "EV high-voltage systems, power electronics, embedded firmware",
+        ],
+        [
+          "Tools",
+          "MATLAB/Simulink, Multisim, LTspice, SolidWorks, KiCAD, Eagle, Arduino IDE, Git/GitHub, VS Code",
+        ],
+      ];
+      const experience = [
+        [
+          "Dec 2026 – Present",
+          "Graduate Apprentice Trainee, Quality (Reliability Lab)",
+          "V-Guard · Kochi Innovation Campus, Kakkanad",
+          "Working in the Reliability Laboratory of the Quality department, with exposure to product reliability, testing practices and quality engineering in an electrical and electronics manufacturing environment.",
+          [
+            "Quality Engineering",
+            "Reliability Testing",
+            "Electrical & Electronic Testing",
+            "Test Equipment",
+            "Failure Analysis",
+            "Technical Documentation",
+          ],
+        ],
+        [
+          "May – Dec 2026",
+          "Robotics & IoT Engineer",
+          "Edubotics Global",
+          "Worked across robotics, embedded systems, IoT and software development on practical solutions for educational and industrial use.",
+          [
+            "Arduino",
+            "ESP32",
+            "Firebase",
+            "Next.js",
+            "JavaScript",
+            "Hardware Integration",
+            "Testing",
+          ],
+          [
+            "Developed and integrated embedded hardware on Arduino and ESP32 platforms, including sensors, actuators and communication interfaces",
+            "Built connected-device solutions on Firebase for real-time data exchange and monitoring",
+            "Contributed to web applications in HTML, CSS and JavaScript, and to business software in Next.js",
+            "Performed hardware integration, functional testing and troubleshooting",
+            "Prepared technical documentation, component lists and handover materials; took part in component selection and technical planning",
+          ],
+        ],
+        [
+          "2025 – 2026",
+          "High Voltage Lead",
+          "MITS E-Baja Team · SAE India BAJA 2026",
+          "Led the high-voltage subsystem of the college electric off-road vehicle: battery and BMS integration, motor controller connection, contactors, pre-charge, fusing, HV interlock, harness design and system validation.",
+        ],
+        [
+          "2024 – 2025",
+          "IoT & Telemetry Lead",
+          "MITS Motorsports · GKDC 2025",
+          "Led telemetry electronics for the Aethon electric go-kart within a 28-member team: sensor integration, ESP32-based acquisition, LoRa link, GPS and Firebase visualisation.",
+        ],
+        [
+          "Jun – Jul 2024",
+          "AI Chatbot Developer Intern",
+          "IBM SkillsBuild",
+          "Developed AI-powered tools and analytics for energy-related applications.",
+        ],
+        [
+          "Jun 2024",
+          "Industrial Intern",
+          "FACT Ltd.",
+          "Exposure to industrial electrical systems, instrumentation, process control, power distribution and plant monitoring.",
+        ],
+      ];
+      const projects = [
+        {
+          cat: "EV & Power",
+          title: "E-Baja 2026: High-Voltage System",
+          role: "High Voltage Lead · team project",
+          status: ["Competed", "done"],
+          desc: "Designed and integrated the high-voltage architecture of an electric off-road competition vehicle, coordinating battery, controller and vehicle-level safety rather than treating each part in isolation.",
+          points: [
+            "Swappable LFP battery pack architecture with BMS integration",
+            "Contactors, pre-charge circuit, fusing and HV interlock / shutdown chain",
+            "HV cable routing, harness planning and serviceability",
+          ],
+          out: "BAJA SAEINDIA 2026: AIR 32 · Kerala Rank 1",
+          tech: ["LFP", "BMS", "Motor controller", "HVIL", "Pre-charge"],
+        },
+        {
+          cat: "Embedded & IoT",
+          title: "Aethon Go-Kart Telemetry",
+          role: "IoT & Telemetry Lead · team project",
+          status: ["Competed", "done"],
+          desc: "Wireless telemetry for a 72 V electric go-kart that streams motor and battery data and GPS position to a live cloud dashboard.",
+          points: [
+            "ESP32-C3 with SX1278 LoRa (433 MHz), NEO-7M GPS and OLED status display",
+            "Firebase Realtime Database with a Chart.js browser dashboard",
+            "Speed, voltage, current, power and energy tracking",
+          ],
+          out: "GKDC 2025: AIR 7 · Kerala Rank 1",
+          tech: ["ESP32-C3", "LoRa", "GPS", "Firebase", "Chart.js"],
+          link: "https://app.notion.com/p/Electric-Go-Kart-IoT-Telemetry-System-3a62c1a668a180fe9914d8f8c31ee6d5?source=copy_link",
+        },
+        {
+          cat: "Research",
+          title: "Ultra-High-Gain DC–DC Converter",
+          role: "Final-year research · team of four",
+          status: ["Research", "res"],
+          desc: "Analysis and simulation of a non-isolated step-up converter topology for hybrid energy applications. Technical detail is withheld while the work is being prepared for journal publication.",
+          points: [
+            "Continuous-conduction-mode analysis and component sizing",
+            "MATLAB/Simulink validation across 12 V and 24 V inputs",
+          ],
+          out: "1 conference paper published · 1 under review · journal draft in progress",
+          tech: ["Power electronics", "MATLAB", "Simulink"],
+        },
+        {
+          cat: "Embedded & IoT",
+          title: "Smart BMS: Active Cell Balancing",
+          role: "Final-year project",
+          status: ["Design study", "dev"],
+          desc: "IoT-enabled active balancing for a 3S Li-ion pack using a flyback pack-to-cell balancer, protection BMS and ESP32 telemetry.",
+          points: [
+            "SPICE model with a real transformer and an interactive web simulation",
+            "Build package: block diagram, schematic and wiring plan",
+            "INA226 / ADS1115 sensing with ESP32 IoT monitoring",
+          ],
+          out: "Design and simulation complete; hardware build and validation next",
+          tech: ["Flyback", "SPICE", "ESP32", "INA226", "ADS1115"],
+        },
+        {
+          cat: "Embedded & IoT",
+          title: "SOLAR TWIN AI",
+          role: "College major project",
+          status: ["Design study", "dev"],
+          desc: "Interactive 3D digital twin of a 400 × 900 mm PV panel at 30° tilt with a rail-mounted, lead-screw cleaning robot, edge AI and predictive maintenance.",
+          points: [
+            "ESP32 motion and safety control with Raspberry Pi 5 edge AI over UART",
+            "SolidWorks assemblies and a browser-based simulation",
+            "Cost-reduced design: scaled components, simplified mechanism",
+            "Edubotics contribution: ESP32-CAM, Arduino control, dust and rain detection logic, Firebase monitoring, BOM and procurement estimates",
+          ],
+          out: "Design and digital twin documented; physical build and validation pending",
+          tech: ["SolidWorks", "ESP32", "Raspberry Pi", "Edge AI"],
+        },
+        {
+          cat: "Software",
+          title: "RealScale Viewer",
+          role: "Personal R&D",
+          status: ["In development", "dev"],
+          desc: "Pipeline that exports SolidWorks parts and assemblies and renders them at real scale, with native Meta Quest VR as the long-term goal.",
+          points: [
+            "C# SolidWorks API exporter: tested on a 12-component, 31-mate assembly",
+            "Rust / wgpu desktop viewer loading the exported scene",
+            "VR stage is planned and not yet built",
+          ],
+          out: "Exporter and desktop viewer working; direct package loading and VR in progress",
+          tech: ["C#", "SolidWorks API", "Rust", "wgpu"],
+        },
+        {
+          cat: "EV & Power",
+          title: "Helada Stabilizer",
+          role: "V-Guard-linked project · design and documentation",
+          status: ["Design study", "res"],
+          desc: "Power-quality stabilizer concept for household refrigerators with variable-speed compressors, backed by a sustainability and energy-savings case.",
+          points: [
+            "Custom KiCad schematic and PCB, with 3D board renders",
+            "Energy-savings calculation, technical design report and presentation",
+          ],
+          out: "Design report, savings calculation, PCB and presentation prepared",
+          tech: ["KiCad", "Power electronics", "Energy savings"],
+        },
+        {
+          cat: "EV & Power",
+          title: "EV Torque Vectoring",
+          role: "Academic mini project",
+          status: ["Simulation", "res"],
+          desc: "Torque-distribution study for an electric vehicle drivetrain, informed by direct and predictive torque-control literature.",
+          points: [
+            "Python model with a PID controller and a generated torque-vectoring dataset",
+            "Abstract and report prepared from the simulation results",
+          ],
+          out: "Abstract, dataset and simulation scripts prepared",
+          tech: ["Python", "PID control", "Machine learning", "EV"],
+        },
+        {
+          cat: "EV & Power",
+          title: "Sensorless BLDC ESC",
+          role: "Personal project",
+          status: ["Design", "res"],
+          desc: "Arduino-based electronic speed controller for a brushless DC motor that estimates rotor position without Hall sensors.",
+          points: [
+            "Control firmware iterations in Arduino code",
+            "Multisim simulation and a custom KiCad PCB",
+          ],
+          out: "Schematic, PCB, simulation, abstract and report prepared",
+          tech: ["Arduino", "BLDC", "KiCad", "Multisim"],
+        },
+        {
+          cat: "Embedded & IoT",
+          title: "Smart Energy Meter Dashboard",
+          role: "Personal project",
+          status: ["Prototype", "dev"],
+          desc: "Web dashboard that records and displays electrical energy readings from an ESP-based meter.",
+          points: [
+            "Flask backend with an HTML/CSS/JS dashboard",
+            "Logged data in a spreadsheet and a Wokwi simulation sketch",
+          ],
+          out: "Dashboard and device sketch built with sample data",
+          tech: ["ESP32", "Flask", "JavaScript", "Wokwi"],
+        },
+        {
+          cat: "Embedded & IoT",
+          title: "Sprint Timer",
+          role: "Course project · 2024",
+          status: ["Built", "done"],
+          desc: "Digital stopwatch for sprint timing built from decade-counter logic and seven-segment displays, with an Arduino clock source.",
+          points: [
+            "CD4017 / CD4033 counter chain with LTS-6980HR displays",
+            "Schematics in Multisim, Eagle and KiCad, plus a custom PCB",
+          ],
+          out: "Working build documented with report, schematic and demo videos",
+          tech: ["Arduino", "CD4033", "KiCad", "Eagle"],
+        },
+        {
+          cat: "Software",
+          title: "Certificate Console",
+          role: "Personal software project",
+          status: ["Active", "dev"],
+          desc: "Grew from a Slides / Apps Script certificate mailer into a Supabase web platform for automated certificate and abstract document generation.",
+          points: [
+            "Template-driven PDF generation and queued email delivery",
+            "Supabase database, edge functions and verification flow",
+          ],
+          out: "Developed independently as a personal project; handed over to Edubotics Global for operational use",
+          tech: ["Supabase", "JavaScript", "Apps Script", "PDF"],
+        },
+      ];
+      const earlier = [
+        [
+          "Incubator Monitor",
+          "ESP sketch · Firebase web dashboard",
+          "Documented",
+        ],
+        [
+          "Rainwater Detector",
+          "555-timer alarm · Eagle and KiCad PCB · report",
+          "Documented",
+        ],
+        [
+          "LVDT Virtual Lab",
+          "Python and web simulation with a 14-segment display for a measurement-lab trainer",
+          "Web simulation",
+        ],
+        [
+          "IBM Zenergy",
+          "AI chatbot resources, carbon-footprint Q&A and an Extra Trees prediction notebook (IBM SkillsBuild)",
+          "Internship",
+        ],
+        [
+          "Telegram & WhatsApp Automation Bots",
+          "Python bots for assignments, reminders and automated replies",
+          "Python",
+        ],
+        [
+          "RFID Attendance System",
+          "Arduino · RFID · Python · Firebase",
+          "Case study ↗",
+          "https://app.notion.com/p/RFID-Based-Attendance-Management-System-6f9fa75aed844b1dbe641769c9980045?source=copy_link",
+        ],
+        [
+          "Automatic Light Intensity Controller",
+          "Arduino · analog sensing · ~18% better energy utilisation",
+          "Case study ↗",
+          "https://app.notion.com/p/Automatic-Light-Intensity-Controller-39e2c1a668a1802bbff3d99ef83241f2?source=copy_link",
+        ],
+        [
+          "IllumiClick",
+          "IoT · Firebase · real-time device control",
+          "Case study ↗",
+          "https://app.notion.com/p/IllumiClick-2ec2c1a668a1835299fe81347fcebd01?source=copy_link",
+        ],
+      ];
+      const lab = [
+        [
+          "Plastic Waste Compactor",
+          "Arduino, BTS7960B actuators, Three.js cycle simulation and a physical build in progress.",
+          "Mechatronics",
+        ],
+        [
+          "PRISM Control",
+          "Solar-panel cleaning bot: ESP32-CAM dust detection, Firebase dashboard, Flutter port in progress.",
+          "Robotics · IoT",
+        ],
+        [
+          "ESP32 Highway Racer",
+          "OLED lane-dodging game played from a phone over the ESP32’s own Wi-Fi access point.",
+          "Embedded",
+        ],
+        [
+          "MPU6050 Flight Simulator",
+          "Tilt-controlled web flight game driven by an Arduino and IMU.",
+          "Sensing",
+        ],
+        [
+          "Mechanical Design Gallery",
+          "SolidWorks work including a smart chair, Theo Jansen linkage, planetary gear and engine assembly.",
+          "View gallery →",
+          "designs/designs.html",
+        ],
+        [
+          "TaskFlow",
+          "Task-management application concept: functionality and interface development (Edubotics Global).",
+          "Web app",
+        ],
+        [
+          "Digital Design & 8051",
+          "Verilog adders, subtractors, comparators and flip-flops with testbenches; Keil 8051 assembly programs.",
+          "Foundations",
+        ],
+        [
+          "Cloud Dashboards",
+          "Real-time Firebase dashboards for telemetry, attendance and IoT monitoring.",
+          "Web & Cloud",
+        ],
+      ];
+      const caps = [
+        [
+          "EV & Power Electronics",
+          "High-voltage architecture, LFP packs and BMS, contactors and pre-charge, DC–DC converter analysis, MATLAB/Simulink",
+        ],
+        [
+          "Embedded & Firmware",
+          "C, Embedded C, Arduino, ESP32 / ESP32-C3 / ESP32-CAM, Raspberry Pi, UART, I2C, SPI, LoRa, GPS",
+        ],
+        [
+          "IoT & Telemetry",
+          "Firebase Realtime Database, Chart.js dashboards, data acquisition, sensor integration, Supabase",
+        ],
+        [
+          "Design & Simulation",
+          "SolidWorks, Fusion 360, KiCAD, Eagle CAD, NI Multisim, LTspice, Proteus, Three.js",
+        ],
+        [
+          "Software",
+          "Python, JavaScript, HTML/CSS, Next.js, Verilog, C#, Rust, Git and GitHub",
+        ],
+        [
+          "Engineering Practice",
+          "Hardware integration, functional testing, troubleshooting, BOM preparation, technical documentation, team leadership; reliability and quality testing (developing at V-Guard)",
+        ],
+      ];
+      const awards = [
+        ["BAJA SAEINDIA 2026", "All India Rank 32", "Kerala #1"],
+        ["GKDC 2025", "All India Rank 7", "Kerala #1"],
+        ["V-Guard Big Idea Tech Competition", "Top 20", "Nationwide finalist"],
+        ["Mazhavil Manorama Fastrack Award", "2nd Runner-Up", ""],
+      ];
+      const certs = [
+        [
+          "Smart Grid Technologies with Cloud Integration",
+          "L&T EduTech",
+          "2025",
+        ],
+        ["Digital Design with Verilog", "NPTEL", "2024"],
+        [
+          "Introduction to Internet of Things",
+          "Cisco Networking Academy",
+          "2024",
+        ],
+        ["Python Essentials", "Cisco Networking Academy", "2024"],
+        ["Artificial Intelligence Fundamentals", "IBM SkillsBuild", "2024"],
+        ["Project Management Fundamentals", "IBM SkillsBuild", "2024"],
+      ];
+
+      // ---------- Render ----------
+      const $ = (id) => document.getElementById(id);
+      const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;");
+      const put = (id, html) => ($(id).innerHTML = html);
+
+      put(
+        "spec",
+        spec
+          .map(([k, v]) => `<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`)
+          .join(""),
+      );
+      put(
+        "kpis",
+        kpis
+          .map(
+            ([n, l]) =>
+              `<div class="kpi"><b>${esc(n)}</b><span>${esc(l)}</span></div>`,
+          )
+          .join(""),
+      );
+      put(
+        "facts",
+        facts
+          .map(([k, v]) => `<div><p class="k">${k}</p><p>${esc(v)}</p></div>`)
+          .join(""),
+      );
+      put(
+        "exp",
+        experience
+          .map(
+            ([w, r, c, d, t, b]) =>
+              `<div class="exp reveal"><div class="when">${w}</div><div><h3>${r}</h3><p class="co">${c}</p><p>${esc(d)}</p>${b ? `<ul>${b.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}${t ? `<div class="tags">${t.map((x) => `<span>${x}</span>`).join("")}</div>` : ""}</div></div>`,
+          )
+          .join(""),
+      );
+      put(
+        "caps",
+        caps
+          .map(
+            ([t, d]) =>
+              `<div class="cap reveal"><h3>${t}</h3><p>${esc(d)}</p></div>`,
+          )
+          .join(""),
+      );
+      put(
+        "earlier",
+        earlier
+          .map(
+            ([t, d, a, h]) =>
+              `<${h ? `a href="${h}" target="_blank" rel="noopener noreferrer"` : "div"} class="r"><span><b>${t}</b><small>${d}</small></span><em>${a}</em></${h ? "a" : "div"}>`,
+          )
+          .join(""),
+      );
+      put(
+        "awards",
+        awards
+          .map(
+            ([t, a, b]) =>
+              `<div class="r"><span><b>${t}</b>${b ? `<small>${b}</small>` : ""}</span><em>${a}</em></div>`,
+          )
+          .join(""),
+      );
+      put(
+        "certs",
+        certs
+          .map(
+            ([t, p, y]) =>
+              `<div class="r"><span><b>${esc(t)}</b><small>${p}</small></span><em>${y}</em></div>`,
+          )
+          .join(""),
+      );
+      put(
+        "lab",
+        lab
+          .map(
+            ([t, d, tag, h]) =>
+              `<${h ? `a href="${h}"` : "div"} class="reveal"><b>${t}</b><p>${esc(d)}</p><span class="mono">${tag}</span></${h ? "a" : "div"}>`,
+          )
+          .join(""),
+      );
+
+      const cats = ["All", ...new Set(projects.map((p) => p.cat))];
+      function draw(cat) {
+        put(
+          "filters",
+          cats
+            .map(
+              (c) =>
+                `<button class="chip ${c === cat ? "on" : ""}" data-c="${c}">${c}</button>`,
+            )
+            .join(""),
+        );
+        put(
+          "cards",
+          projects
+            .filter((p) => cat === "All" || p.cat === cat)
+            .map(
+              (p) => `
+    <article class="card reveal in">
+      <div class="top"><span class="cat">${p.cat}</span><span class="badge b-${p.status[1]}">${p.status[0]}</span></div>
+      <h3>${p.title}</h3><p class="role">${p.role}</p><p>${esc(p.desc)}</p>
+      <ul>${p.points.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>
+      <p class="out">${esc(p.out)}</p>
+      <div class="tags">${p.tech.map((t) => `<span>${t}</span>`).join("")}</div>
+      ${p.link ? `<a class="more" href="${p.link}" target="_blank" rel="noopener noreferrer">View case study ↗</a>` : ""}
+    </article>`,
+            )
+            .join(""),
+        );
+      }
+      $("filters").addEventListener(
+        "click",
+        (e) => e.target.dataset.c && draw(e.target.dataset.c),
+      );
+      draw("All");
+
+      // ---------- Nav & reveal ----------
+      const links = $("links");
+      $("menu").addEventListener("click", () => links.classList.toggle("show"));
+      links.addEventListener("click", () => links.classList.remove("show"));
+      const io = new IntersectionObserver(
+        (es) =>
+          es.forEach((e) => {
+            if (e.isIntersecting) {
+              e.target.classList.add("in");
+              io.unobserve(e.target);
+            }
+          }),
+        { threshold: 0.1 },
+      );
+      document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
+
+      // Email is assembled at click time so the address is not exposed in the page source or visible text
+      $("email-btn").addEventListener("click", (e) => {
+        e.preventDefault();
+        location.href =
+          "mailto:" + ["dilshadmuhammed.9153", "gmail.com"].join("@");
+      });
+
+      $("theme").addEventListener("click", () => {
+        const d = document.documentElement,
+          dark = d.dataset.theme
+            ? d.dataset.theme === "dark"
+            : matchMedia("(prefers-color-scheme: dark)").matches;
+        d.dataset.theme = dark ? "light" : "dark";
+      });
+    </script>
+  </body>
+</html>
